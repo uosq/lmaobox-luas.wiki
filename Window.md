@@ -25,6 +25,18 @@ local window = alib.window:create(
 
 ```
 
+## How to render (using example above)
+You can render it once with ``:render()`` like this
+```lua
+window:render()
+```
+or inside a callback
+```lua
+callbacks.Register("Draw","something",function()
+    window:render()
+end)
+```
+
 ## Properties
 ``name`` - is the name
 
