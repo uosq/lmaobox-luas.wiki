@@ -24,3 +24,22 @@ local window = alib.window:create(
 )
 
 ```
+
+## Properties
+``name`` - is the name
+
+``x`` is the X coordinate
+
+``y`` is the Y coordinate
+
+``width`` is the horizontal size
+
+``height`` is the vertical size
+
+``bg_color`` is the background color
+
+``sel_color`` is the color when you hover the mouse in it
+
+``outline_thickness`` is the thickness of the outline (border)
+
+``outline_color``  is the color of the outline (border)
