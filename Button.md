@@ -33,6 +33,18 @@ local button = alib.button:create(
 )
 ```
 
+## How to render (using example above)
+You can render it once with ``:render()`` like this
+```lua
+button:render()
+```
+or inside a callback
+```lua
+callbacks.Register("Draw","something",function()
+    button:render()
+end)
+```
+
 ## Properties
 ``name`` = name
 
