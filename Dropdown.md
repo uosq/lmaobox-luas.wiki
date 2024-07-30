@@ -5,8 +5,8 @@ local dropdown = alib.dropdown:create(
     name,
     parent,
     x, y, width, height, outline thickness,
-    dropdown_theme,
-    values_theme,
+    dropdown theme,
+    values theme,
     values
 )
 ```
