@@ -1,0 +1,26 @@
+A 'window' can be used to make it easier to position buttons, sliders, etc.
+
+# How to use
+```lua
+local theme = alib.theme:new()
+
+local window = alib.window:create(
+   'window name',
+   x, y, width, height,
+   theme,
+   outline thickness
+)
+```
+## Example
+```lua
+
+local theme = alib.theme:new()
+
+local window = alib.window:create(
+   'main window', -- the window name
+   300, 400, 500, 300, -- x, y, width, height
+   theme, -- the theme
+   2 -- the outline thickness (the window border)
+)
+
+```
