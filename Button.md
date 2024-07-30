@@ -5,7 +5,8 @@ A 'button' is a button. You click it and something happens, there's not much to 
 local theme = alib.theme:new()
 
 local button = alib.button:create(
-    'button name', 'text',
+    'button name',
+    'text',
     x, y, width, height,
     theme,
     outline thickness,
