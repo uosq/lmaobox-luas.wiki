@@ -46,7 +46,7 @@ end)
 ```
 
 ## Properties
-``name`` = name
+``name`` is the name of the button
 
 ``x`` is the X coordinate
 
